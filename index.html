@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt">
+<!-- ============================================================
+  Equipa Flex — site da PAP (HTML + CSS + JavaScript)
+  Estrutura: index.html (conteúdo) · style.css (aspeto) ·
+  script.js (pesquisa, filtros e capítulos) · pdf/ (livro em PDF)
+  Para editar: altera o texto aqui, as cores no style.css e os
+  resumos dos capítulos no script.js (lista CHAPTERS).
+  ============================================================ -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Manual Equipa Flex — Transição para o Trabalho Remoto e Híbrido</title>
+<meta name="description" content="Site de apresentação do manual da PAP de Euridice Pequeno: o que o livro explica, capítulo a capítulo, com o PDF completo para ler e descarregar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@1,8..60,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Secções do site">
+  <div class="wrap">
+    <a href="#resumo">Resumo</a><a href="#dados">Dados</a><a href="#capitulos">Capítulos</a>
+    <a href="#lei">A lei</a><a href="#plano">Plano de 90 dias</a><a href="#perguntas">Perguntas</a>
+    <a href="#anexos">Anexos</a>
+    <a class="dl" href="pdf/Manual_PAP_Equipa_Flex_2026_2027.pdf" download="Manual_Equipa_Flex_Trabalho_Remoto_e_Hibrido.pdf">⬇ PDF completo</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Prova de Aptidão Profissional · Ano letivo 2026/2027 · Edição de dezembro de 2026</p>
+      <h1>Transição para o <em>Trabalho Remoto e Híbrido</em></h1>
+      <p class="sub">Manual de apoio e aplicação para organizações — o que o manual explica, capítulo a capítulo, e o livro inteiro em PDF para ler e descarregar.</p>
+      <p class="byline">Autoria de <strong>Euridice Pequeno</strong> · Equipa Flex: proposta de implementação e gestão empresarial</p>
+      <div class="cta">
+        <a class="btn primary" href="pdf/Manual_PAP_Equipa_Flex_2026_2027.pdf" download="Manual_Equipa_Flex_Trabalho_Remoto_e_Hibrido.pdf">⬇ Descarregar o livro (PDF)</a>
+        <a class="btn ghost" href="#livro">Ler aqui no site</a>
+        <a class="btn ghost" href="#capitulos">Explorar os capítulos</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>106</b><span>páginas</span></div>
+        <div class="stat"><b>25</b><span>capítulos</span></div>
+        <div class="stat"><b>13</b><span>anexos práticos</span></div>
+        <div class="stat"><b>5</b><span>eixos de decisão</span></div>
+      </div>
+    </div>
+    <img src="capa.webp" alt="Ilustração de uma equipa em regime híbrido: colegas a trabalhar juntos no escritório ligados a colegas a trabalhar a partir de casa" width="1200" height="800">
+  </div>
+</header>
+
+<main>
+<section id="resumo">
+  <div class="wrap">
+    <p class="eyebrow">O essencial</p>
+    <h2>De que trata este manual?</h2>
+    <p class="lead">Não é só «trabalhar a partir de casa». O manual trata a passagem ao regime remoto e híbrido como uma <strong>transformação organizacional</strong> — legislação, processos, tecnologia, liderança, saúde ocupacional, proteção de dados e cultura interna — para que o trabalho seja feito com qualidade, previsibilidade, segurança e equidade. A recomendação central: diagnosticar, aprovar uma política transparente, testar numa equipa-piloto e só depois alargar.</p>
+    <div class="grid g3">
+      <article class="card"><span class="tag">Para a direção</span><h3>As decisões a tomar</h3><p>Modelo, critérios de elegibilidade, número de dias à distância e compensações — e as consequências de cada escolha.</p></article>
+      <article class="card"><span class="tag">Para recursos humanos</span><h3>Processos e obrigações</h3><p>Acordos escritos, direitos e deveres, despesas, tempos de trabalho, privacidade e segurança, artigo a artigo.</p></article>
+      <article class="card"><span class="tag">Para chefias e colaboradores</span><h3>As práticas do dia a dia</h3><p>Como comunicar, organizar o tempo, acompanhar sem controlar e manter o bem-estar e a cultura da equipa.</p></article>
+    </div>
+
+    <h3 style="margin:36px 0 6px;font-size:1.3rem">Os cinco eixos da decisão</h3>
+    <p class="lead">É assim que o resumo executivo organiza todo o manual:</p>
+    <div class="grid g2 eixos">
+      <article class="card eixo"><div class="n">1</div><div><h3>Conformidade</h3><p>Acordos escritos, direitos, despesas, tempos de trabalho, privacidade e segurança.</p></div></article>
+      <article class="card eixo"><div class="n">2</div><div><h3>Capacidade</h3><p>Equipamentos, conectividade, competências digitais, autonomia e formação.</p></div></article>
+      <article class="card eixo"><div class="n">3</div><div><h3>Coordenação</h3><p>Objetivos verificáveis, canais adequados, documentação e reuniões com propósito.</p></div></article>
+      <article class="card eixo"><div class="n">4</div><div><h3>Proteção</h3><p>Ergonomia, saúde mental, desconexão, cibersegurança e continuidade do serviço.</p></div></article>
+      <article class="card eixo"><div class="n">5</div><div><h3>Avaliação</h3><p>Indicadores, consulta aos colaboradores, projeto-piloto e melhoria contínua.</p></div></article>
+      <article class="card eixo"><div class="n">✦</div><div><h3>A Equipa Flex</h3><p>Empresa fictícia de serviços administrativos e digitais com 30 trabalhadores. Cenário-base a aprovar: 24 elegíveis (18 híbridos, a 2 dias remotos por semana, e 6 remotos) e 6 presenciais; compensação estimada de 132 €/mês e piloto de 11 de janeiro a 10 de abril de 2027. Todos os valores são pressupostos pedagógicos, não resultados reais.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="dados">
+  <div class="wrap">
+    <p class="eyebrow">Capítulo 2 · O que dizem os dados</p>
+    <h2>O trabalho híbrido em números</h2>
+    <p class="lead">Antes de decidir regras, o manual olha para os números oficiais e para a investigação — e termina com o que os números <em>não</em> permitem concluir.</p>
+    <div class="grid g2">
+      <article class="card">
+        <h3>Portugal e União Europeia</h3>
+        <div class="bars" style="margin-top:16px">
+          <div class="bar-row"><div class="lbl"><span>População empregada que trabalhou a partir de casa (PT)</span><b>20,3%</b></div><div class="track"><div class="fill" style="width:20.3%"></div></div></div>
+          <div class="bar-row"><div class="lbl"><span>De quem trabalhou em casa, em regime híbrido regular</span><b>44,4%</b></div><div class="track"><div class="fill" style="width:44.4%"></div></div></div>
+          <div class="bar-row"><div class="lbl"><span>De quem trabalhou em casa, sempre em casa</span><b>23,8%</b></div><div class="track"><div class="fill" style="width:23.8%"></div></div></div>
+          <div class="bar-row"><div class="lbl"><span>Trabalhadores da UE em regime híbrido</span><b>≈24%</b></div><div class="track"><div class="fill" style="width:24%"></div></div></div>
+        </div>
+        <p class="note">Valores citados no manual: análise da Randstad Research aos dados do Inquérito ao Emprego do INE (3.º trimestre de 2026, consultada a 15 de dezembro de 2026) e Eurofound, Inquérito Europeu às Condições de Trabalho de 2024 (relatório de 2026). Atenção aos denominadores: os 44,4% e os 23,8% são de quem trabalhou em casa, não de toda a população empregada — o híbrido é a categoria mais frequente, não necessariamente a maioria absoluta.</p>
+      </article>
+      <article class="card">
+        <h3>O que a investigação mostra</h3>
+        <p style="margin-bottom:12px"><strong>Dois dias por semana em casa</strong> reduziram a saída de trabalhadores em cerca de <strong>um terço</strong>, aumentaram a satisfação e não prejudicaram avaliações de desempenho nem promoções — ensaio aleatorizado com 1 612 trabalhadores publicado na revista <em>Nature</em> (Bloom, Han &amp; Liang, 2024).</p>
+        <p style="margin-bottom:12px">Em Portugal, condições domésticas inadequadas associaram-se a maior risco de deterioração da saúde e de perda de produtividade — estudo transversal com 1 069 participantes (Perelman et al., 2024), que mostra associações, não causalidade. E o ensaio da <em>Nature</em> decorreu numa empresa tecnológica chinesa, com trabalhadores qualificados, durante seis meses — não se transfere automaticamente para uma PME portuguesa.</p>
+        <p>Mais de <strong>2,5 dias por semana</strong> à distância associou-se a piores relações entre colegas na meta-análise de Gajendran &amp; Harrison (2007) — um resultado histórico, não um limite legal nem uma regra universal. Entre os trabalhadores híbridos da UE, 48% têm autonomia sobre horário e local, mas 22% têm pouca margem de decisão (Eurofound). Conclusão do manual: o teletrabalho não é sempre melhor nem pior — <strong>depende da conceção do regime e das condições concretas</strong>.</p>
+      </article>
+    </div>
+
+    <h3 style="margin:36px 0 6px;font-size:1.3rem">Os quatro modelos (capítulo 1)</h3>
+    <p class="lead">Teletrabalho é trabalho subordinado em local não determinado pelo empregador, com tecnologias de comunicação (art. 165.º). O híbrido não é uma figura autónoma: é teletrabalho em alternância — e mesmo um dia por semana exige acordo escrito.</p>
+    <div class="grid g4">
+      <article class="card"><span class="tag">Modelo 1</span><h3>Presencial</h3><p>Toda a atividade nas instalações. Faz sentido em atendimento presencial obrigatório ou dependência de equipamento no local.</p></article>
+      <article class="card"><span class="tag">Modelo 2</span><h3>Remoto integral</h3><p>Toda a atividade à distância. Exige acordo escrito, equipamento e regras de contacto presencial previstas na lei.</p></article>
+      <article class="card"><span class="tag">Modelo 3</span><h3>Híbrido com dias fixos</h3><p>Dias iguais para toda a equipa, definidos no regulamento. Coordenação simples e momentos de contacto previsíveis.</p></article>
+      <article class="card"><span class="tag">Modelo 4</span><h3>Híbrido flexível</h3><p>O colaborador escolhe os dias dentro de regras acordadas. Exige objetivos escritos — sem eles, avalia-se a presença.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="capitulos">
+  <div class="wrap">
+    <p class="eyebrow">O livro, capítulo a capítulo</p>
+    <h2>Os 25 capítulos explicados</h2>
+    <p class="lead">Toque num capítulo para ver o que ele ensina, os temas que trata e como se aplica na Equipa Flex. A página indicada é a página do PDF onde o capítulo começa.</p>
+    <div class="tools">
+      <label class="search">🔍 <input id="q" type="search" placeholder="Pesquisar: lei, reuniões, saúde, liderança…" aria-label="Pesquisar capítulos"></label>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por parte do manual">
+      <button type="button" data-part="all" aria-pressed="true">Todos</button>
+      <button type="button" data-part="bases" aria-pressed="false">Bases (1–3)</button>
+      <button type="button" data-part="pessoas" aria-pressed="false">Pessoas (4–8)</button>
+      <button type="button" data-part="organizacao" aria-pressed="false">Organização (9–11)</button>
+      <button type="button" data-part="processos" aria-pressed="false">Processos (12–14)</button>
+      <button type="button" data-part="aprofundar" aria-pressed="false">Aprofundar (15–22)</button>
+      <button type="button" data-part="fecho" aria-pressed="false">Perguntas, conclusão e visão (23–25)</button>
+    </div>
+    <div id="chapters"></div>
+    <p class="empty" id="empty">Nenhum capítulo corresponde à pesquisa. Experimente outra palavra — por exemplo «lei», «tempo» ou «saúde».</p>
+  </div>
+</section>
+
+<section id="lei">
+  <div class="wrap">
+    <p class="eyebrow">Capítulo 3 · Enquadramento legal em Portugal</p>
+    <h2>A lei do teletrabalho, em resumo</h2>
+    <p class="lead">O regime está nos artigos 165.º a 171.º do Código do Trabalho (Lei n.º 7/2009, na redação das Leis n.ºs 83/2021 e 13/2023), articulados com os arts. 199.º-A, 202.º e 20.º e com as Leis n.ºs 58/2019 e 102/2009. O manual explica-o artigo a artigo; aqui fica o essencial.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Artigo</th><th>Matéria</th><th>O que a lei exige, segundo o manual</th></tr></thead>
+        <tbody>
+          <tr><td class="art">165.º</td><td>Noção</td><td>Trabalho subordinado em local não determinado pelo empregador, com recurso a tecnologias de informação e comunicação.</td></tr>
+          <tr><td class="art">166.º</td><td>Acordo escrito</td><td>O regime depende sempre de acordo escrito (no contrato inicial ou autónomo), que define permanência ou alternância, local habitual, horário e atividade. O local do acordo é o local de trabalho para todos os efeitos legais.</td></tr>
+          <tr><td class="art">166.º-A</td><td>Direito ao teletrabalho</td><td>Direitos especiais: vítimas de violência doméstica; filho até 3 anos ou, sem limite de idade, com deficiência, doença crónica ou oncológica; extensão até aos 8 anos em alternância entre progenitores ou família monoparental (exceto microempresas); cuidador informal não principal até 4 anos. A recusa de um pedido compatível tem de ser escrita e fundamentada, e ninguém pode ser sancionado por se opor a uma proposta da empresa.</td></tr>
+          <tr><td class="art">167.º</td><td>Duração e cessação</td><td>Acordo de duração determinada (até seis meses, renovável) ou indeterminada, com denúncia e cessação nos termos legais. Cessar o regime não é cessar o contrato de trabalho.</td></tr>
+          <tr><td class="art">168.º</td><td>Equipamentos e despesas</td><td>O empregador disponibiliza os equipamentos e sistemas necessários e compensa <strong>integralmente</strong> as despesas adicionais comprovadas (energia, rede…).</td></tr>
+          <tr><td class="art">169.º</td><td>Igualdade de direitos</td><td>Os mesmos direitos e deveres de quem tem a mesma categoria: retribuição, formação, promoção e proteção da saúde.</td></tr>
+          <tr><td class="art">169.º-A</td><td>Reuniões e controlo</td><td>Reuniões dentro do horário de trabalho e proibição de ligação permanente por imagem ou som para verificar a atividade.</td></tr>
+          <tr><td class="art">169.º-B</td><td>Contactos presenciais</td><td>O acordo prevê a periodicidade e o modo dos contactos presenciais com a chefia e a equipa — sem intervalo superior a dois meses — e o dever de abstenção de contacto no descanso.</td></tr>
+          <tr><td class="art">199.º-A</td><td>Direito à desconexão</td><td>Fora do horário, o empregador deve abster-se de contactar o trabalhador no período de descanso. A única exceção legal é a <strong>força maior</strong> — uma «urgência» operacional definida internamente não cria exceção. Reforçado pelo art. 169.º-B, n.º 1, al. b).</td></tr>
+          <tr><td class="art">170.º / 20.º</td><td>Privacidade</td><td>A verificação do trabalho respeita a dignidade e a privacidade; meios de vigilância à distância têm limites apertados (ver também a Lei n.º 58/2019 e as orientações da CNPD de abril de 2020, anteriores à lei atual).</td></tr>
+          <tr><td class="art">170.º-A</td><td>Segurança e saúde</td><td>Exames de saúde antes da implementação e depois anuais; acesso ao local de teletrabalho entre as 9h e as 19h, dentro do horário acordado e nos limites legais (Lei n.º 102/2009). O regime de reparação de acidentes de trabalho aplica-se ao teletrabalho, sendo local de trabalho o indicado no acordo (Lei n.º 98/2009).</td></tr>
+          <tr><td class="art">171.º</td><td>Fiscalização</td><td>Cabe ao serviço com competência inspetiva do ministério do trabalho fiscalizar o cumprimento das normas do teletrabalho, incluindo segurança e saúde. A representação coletiva é abrangida pelo art. 169.º.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid g3" style="margin-top:16px">
+      <article class="card"><span class="tag">Portaria n.º 292-A/2023</span><h3>Eletricidade: 0,10 €/dia</h3><p>Valor-limite diário do consumo de eletricidade residencial isento de imposto e contribuições.</p></article>
+      <article class="card"><span class="tag">Portaria n.º 292-A/2023</span><h3>Internet: 0,40 €/dia</h3><p>Valor-limite diário do consumo de internet pessoal, nas mesmas condições de isenção.</p></article>
+      <article class="card"><span class="tag">Portaria n.º 292-A/2023</span><h3>Equipamento: 0,50 €/dia</h3><p>Computador ou equipamento informático equivalente do trabalhador. Atenção: são limites de isenção fiscal/contributiva, majorados em 50% se resultarem de instrumento coletivo negocial — não substituem a obrigação de compensar as despesas adicionais comprovadas. «Dia completo» é um período à distância não inferior a um sexto das horas semanais (Portaria, art. 3.º, n.º 2): no cenário da Equipa Flex, 264 dias completos/mês × 0,50 € (eletricidade + internet) = 132 €/mês estimados.</p></article>
+    </div>
+    <p class="note">Resumo de apresentação do conteúdo do manual — não é aconselhamento jurídico. Os textos legais devem ser conferidos na versão consolidada e no Diário da República à data da aplicação, como o próprio manual recomenda.</p>
+  </div>
+</section>
+
+<section id="plano">
+  <div class="wrap">
+    <p class="eyebrow">Capítulo 12 · Implementação em 90 dias</p>
+    <h2>Do diagnóstico ao regime estável</h2>
+    <p class="lead">O manual junta tudo num plano de três fases, com proposta de calendário para a Equipa Flex: piloto de 11 de janeiro a 10 de abril de 2027. Serve para implementar do zero ou como lista de verificação para fechar lacunas de um regime que já existe.</p>
+    <div class="timeline">
+      <article class="card phase"><span class="dot"></span><p class="days">Dias 1–30 · Preparar</p><h3>Regras escritas e comunicadas</h3><p>Escolher o modelo, aprovar critérios de elegibilidade, adotar o modelo de acordo, fixar prazos internos, definir a compensação de despesas, identificar equipamentos e rever as políticas internas.</p></article>
+      <article class="card phase"><span class="dot"></span><p class="days">Dias 31–60 · Pilotar</p><h3>Um grupo reduzido em regime</h3><p>Piloto com 8 trabalhadores (6 híbridos, 2 remotos), formação a trabalhadores e chefias, objetivos mensuráveis e registo das dificuldades. Para alargar: 100% de acordos e exames aplicáveis, pelo menos 95% de tarefas dentro do prazo e nenhum incidente crítico por resolver — metas propostas, não resultados.</p></article>
+      <article class="card phase"><span class="dot"></span><p class="days">Dias 61–90 · Consolidar</p><h3>Regras estáveis, revisão marcada</h3><p>Corrigir o que o piloto revelou, alargar às restantes equipas elegíveis, publicar as regras de desconexão, fixar os indicadores e calendarizar a revisão anual.</p></article>
+    </div>
+
+    <div class="grid g2" style="margin-top:28px">
+      <article class="card">
+        <h3>✅ Vantagens com evidência (capítulo 15)</h3>
+        <ul style="margin:10px 0 0;padding-left:20px;color:var(--muted)">
+          <li>Satisfação profissional mais alta e menos saídas da empresa no híbrido bem desenhado.</li>
+          <li>Autonomia sobre tempo e local associada a melhores condições e maior perceção de justiça.</li>
+          <li>Concentração protegida para tarefas exigentes, sem as interrupções do escritório.</li>
+          <li>Acesso a talento sem depender da distância às instalações.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>⚠️ Riscos a prevenir (capítulos 8, 14 e 15)</h3>
+        <ul style="margin:10px 0 0;padding-left:20px;color:var(--muted)">
+          <li>Isolamento e perda de laços informais — o risco mais documentado.</li>
+          <li>Fronteiras borradas: trabalho a ocupar o tempo de descanso.</li>
+          <li>Sobrecarga, vigilância excessiva e stress, em chefias e colaboradores.</li>
+          <li>Decisões tomadas sem quem está à distância e acesso desigual à informação.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas">
+  <div class="wrap">
+    <p class="eyebrow">Capítulo 23 · Perguntas frequentes</p>
+    <h2>As dúvidas de quem entra no regime</h2>
+    <p class="lead">Respostas curtas do manual, cada uma com remissão para o capítulo onde o tema é desenvolvido.</p>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section id="anexos">
+  <div class="wrap">
+    <p class="eyebrow">Instrumentos de trabalho</p>
+    <h2>Os 13 anexos</h2>
+    <p class="lead">Ferramentas prontas a usar, do modelo de acordo à matriz de elegibilidade — consolidadas nesta edição em 13 instrumentos (Anexos A a M).</p>
+    <h3 class="part">Instrumentos principais <span>— Anexos A a E</span></h3>
+    <div class="grid g2" id="annex-a"></div>
+    <h3 class="part">Modelos, planos e matriz <span>— Anexos F a M</span></h3>
+    <div class="grid g2" id="annex-f"></div>
+  </div>
+</section>
+
+<section id="livro">
+  <div class="wrap">
+    <div class="pdf-card">
+      <p class="eyebrow" style="color:var(--amber)">O livro completo</p>
+      <h2>Manual em PDF — ler e descarregar</h2>
+      <p>«Transição para o Trabalho Remoto e Híbrido — manual de apoio e aplicação para organizações», de Euridice Pequeno. Produto da Prova de Aptidão Profissional, ano letivo 2026/2027, edição de dezembro de 2026: resumo executivo, 25 capítulos, bibliografia e 13 anexos.</p>
+      <div class="cta">
+        <a class="btn primary" href="pdf/Manual_PAP_Equipa_Flex_2026_2027.pdf" download="Manual_Equipa_Flex_Trabalho_Remoto_e_Hibrido.pdf">⬇ Descarregar o PDF</a>
+        <a class="btn ghost" href="pdf/Manual_PAP_Equipa_Flex_2026_2027.pdf" target="_blank" rel="noopener">Abrir em ecrã inteiro</a>
+      </div>
+      <div class="pdf-meta"><span>106 páginas</span><span>Formato A4</span><span>≈ 0,7 MB</span><span>Edição de dezembro de 2026</span><span>Como citar: Pequeno, E. (2026)</span></div>
+      <!-- Acesso ao ficheiro PDF, guardado na pasta pdf/ do projeto.
+           O target="_blank" faz o PDF abrir numa nova aba do navegador. -->
+      <ul class="pdf-lista">
+        <li><a href="pdf/Manual_PAP_Equipa_Flex_2026_2027.pdf" target="_blank" rel="noopener">📄 Abrir o manual completo em PDF (nova aba)</a></li>
+      </ul>
+    </div>
+    <iframe class="pdf" src="pdf/Manual_PAP_Equipa_Flex_2026_2027.pdf" title="Leitor do manual completo em PDF"></iframe>
+    <p class="note">Se o leitor não carregar no seu telemóvel, use o botão «Descarregar o PDF» ou «Abrir em ecrã inteiro».</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:var(--ink)">Manual Equipa Flex — Transição para o Trabalho Remoto e Híbrido</strong></p>
+    <p>Autoria: Euridice Pequeno · Produto da Prova de Aptidão Profissional · Ano letivo 2026/2027 · Edição de dezembro de 2026.<br>
+    Base legal citada no manual: Código do Trabalho, arts. 165.º a 171.º, 199.º-A, 202.º e 20.º; Leis n.ºs 98/2009, 58/2019 e 102/2009; Portaria n.º 292-A/2023; Regulamento (UE) 2016/679; Diretiva (UE) 2019/1158; orientações da CNPD, da ACT e da EU-OSHA.<br>
+    A Equipa Flex é uma empresa fictícia criada para a componente prática da PAP; os dados estatísticos, estudos e referências legais estão identificados nas respetivas fontes.</p>
+    <p>«Quase tudo o que determina o sucesso do regime não depende de tecnologia: regras escritas, objetivos claros, comunicação explícita, contacto deliberado e respeito pelo tempo de descanso.» — ideia central da conclusão do manual (capítulo 24).</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

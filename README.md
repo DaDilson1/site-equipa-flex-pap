@@ -2,7 +2,8 @@
 
 Site de apresentação do manual **«Transição para o Trabalho Remoto e Híbrido»**
 (Prova de Aptidão Profissional, ano letivo 2026/2027), feito em **HTML, CSS e JavaScript**
-puros, sem frameworks. Explica o conteúdo do manual capítulo a capítulo e disponibiliza
+puros, sem frameworks. Versão visual e resumida: cartões com imagens clicáveis que abrem uma janela
+popup com a imagem maior e o essencial por baixo. Disponibiliza também
 o livro completo em PDF para ler e descarregar.
 
 ## Estrutura do projeto
@@ -11,9 +12,9 @@ o livro completo em PDF para ler e descarregar.
 |---|---|
 | `index.html` | Estrutura e textos principais da página |
 | `style.css` | Aspeto visual: cores, tamanhos, cartões, responsivo |
-| `script.js` | Pesquisa, filtros e cartões dos 25 capítulos (lista `CHAPTERS`) |
+| `script.js` | Cartões clicáveis, janela popup, pesquisa e filtros (listas `TEMAS` e `CAPITULOS`) |
 | `pdf/Manual_PAP_Equipa_Flex_2026_2027.pdf` | O manual completo (106 páginas) |
-| `capa.webp` | Imagem de capa usada no site |
+| `imagens/` | Imagens dos cartões (`capa.webp`, `bases.webp`, `pessoas.webp`, `organizacao.webp`, `futuro.webp`) |
 
 ## Abrir e editar no VS Code
 
@@ -31,13 +32,14 @@ mas o Live Server é mais prático para editar.
 - **Mudar um título ou texto** → `index.html`, procura o texto e altera.
 - **Mudar as cores** → `style.css`, variáveis `--teal`, `--amber` e `--coral`
   logo no início do ficheiro (`:root`).
-- **Editar o resumo de um capítulo** → `script.js`, lista `CHAPTERS`:
-  cada capítulo tem `title` (título), `part` (parte), `page` (página) e `text` (resumo).
-- **Adicionar um capítulo** → copia um bloco da lista `CHAPTERS`, cola-o a seguir
-  e muda o número, o título e o texto. Guarda e vê o resultado no browser.
+- **Editar o resumo de um capítulo** → `script.js`, lista `CAPITULOS`:
+  cada capítulo tem `titulo`, `pagina`, `resumo` (cartão) e `texto` (janela popup).
+- **Editar os cartões grandes** → `script.js`, lista `TEMAS`.
+- **Adicionar um capítulo** → copia um bloco da lista `CAPITULOS`, cola-o a seguir
+  e muda o número, o título e os textos. Guarda e vê o resultado no browser.
 - **Substituir o manual** → troca o ficheiro `pdf/Manual_PAP_Equipa_Flex_2026_2027.pdf` por outro com o mesmo nome.
-- **Mudar a imagem de capa** → troca o ficheiro `capa.webp` por outra imagem
-  com o mesmo nome.
+- **Mudar uma imagem** → troca o ficheiro dentro de `imagens/` por outra imagem
+  com o mesmo nome, ou muda o caminho `imagem:` no `script.js`.
 
 ## Publicar no GitHub Pages
 
